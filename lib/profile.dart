@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:google_fonts/google_fonts.dart';
 
 class Profile extends StatelessWidget {
   const Profile({super.key});
@@ -20,7 +21,7 @@ class Profile extends StatelessWidget {
             SizedBox(height: 10),
             Text(
               "Lulu Fathima",
-              style: TextStyle(
+              style: GoogleFonts.italiana(
                 color: Colors.black,
                 fontSize: 24,
                 fontWeight: FontWeight.bold,
@@ -41,6 +42,7 @@ class Profile extends StatelessWidget {
                 color: Colors.white,
                 child: Row(
                   children: [
+                    SizedBox(width: 10,),
                     Icon(Icons.call),
                     SizedBox(width: 20),
                     Text("7907003465"),
@@ -55,6 +57,7 @@ class Profile extends StatelessWidget {
                 color: Colors.white,
                 child: Row(
                   children: [
+                    SizedBox(width: 10,),
                     Icon(Icons.message),
                     SizedBox(width: 20),
                     Text("lulufathima@gmail.com"),
